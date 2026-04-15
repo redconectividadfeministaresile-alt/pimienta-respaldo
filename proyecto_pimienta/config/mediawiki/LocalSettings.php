@@ -192,3 +192,22 @@ $wgHooks['BeforePageDisplay'][] = static function ( $out, $skin ) {
 };
 # -------------------------------
 $wgShowExceptionDetails = true;
+# --- MEJORAS PROYECTO AGUARIBAY 15ABRIL ---
+
+# Permisos de Archivos (Para la Biblioteca y Radio)
+$wgEnableUploads = true;
+$wgFileExtensions = array( 'png', 'gif', 'jpg', 'jpeg', 'pdf', 'mp3', 'ogg', 'wav' );
+$wgMaxUploadSize = 1024 * 1024 * 100; // 100MB
+
+# Mapas del Territorio
+// wfLoadExtension( 'Maps' );
+// $egMapsDefaultService = 'leaflet';
+
+# Editor Visual (Para que todxs puedan editar sin código)
+wfLoadExtension( 'VisualEditor' );
+$wgVisualEditorAvailableSkins = [ 'minerva' => true, 'vector-2022' => true ];
+$wgDefaultUserOptions['visualeditor-enable'] = 1;
+# Esto es para que el VisualEditor sepa dónde está parado:
+$wgVirtualRestConfig['modules']['parsoid'] = [
+    'url' => $wgServer . $wgScriptPath . '/rest.php',
+];

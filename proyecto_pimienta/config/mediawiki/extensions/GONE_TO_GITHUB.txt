@@ -1,0 +1,1 @@
+Maps is now hosted over on GitHub at https://github.com/JeroenDeDauw/Maps

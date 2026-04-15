@@ -1,0 +1,14 @@
+*~
+*.kate-swp
+
+!.*
+.idea/
+
+vendor/
+extensions/
+
+composer.phar
+composer.lock
+
+node_modules/**
+vendor/**
